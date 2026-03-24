@@ -1,0 +1,16 @@
+coffeeshop:
+  special-offer: "25% off on all beverages this Friday"
+  open-hours:
+    start: "8:00 AM"
+    end: "10:00 PM"
+  menu:
+    - name: "Espresso"
+      price: 3.00
+    - name: "Cappuccino"
+      price: 3.50
+    - name: "Latte"
+      price: 4.00
+    - name: "Mocha"
+      price: 4.50
+    - name: "Tea"
+      price: 2.50
